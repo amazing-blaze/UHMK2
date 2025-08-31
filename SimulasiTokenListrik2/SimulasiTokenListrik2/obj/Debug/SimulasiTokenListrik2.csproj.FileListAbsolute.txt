@@ -1,0 +1,10 @@
+C:\Users\Devan\source\repos\SimulasiTokenListrik2\SimulasiTokenListrik2\bin\Debug\SimulasiTokenListrik2.exe.config
+C:\Users\Devan\source\repos\SimulasiTokenListrik2\SimulasiTokenListrik2\bin\Debug\SimulasiTokenListrik2.exe
+C:\Users\Devan\source\repos\SimulasiTokenListrik2\SimulasiTokenListrik2\bin\Debug\SimulasiTokenListrik2.pdb
+C:\Users\Devan\source\repos\SimulasiTokenListrik2\SimulasiTokenListrik2\obj\Debug\SimulasiTokenListrik2.csproj.AssemblyReference.cache
+C:\Users\Devan\source\repos\SimulasiTokenListrik2\SimulasiTokenListrik2\obj\Debug\SimulasiTokenListrik2.Form2.resources
+C:\Users\Devan\source\repos\SimulasiTokenListrik2\SimulasiTokenListrik2\obj\Debug\SimulasiTokenListrik2.Properties.Resources.resources
+C:\Users\Devan\source\repos\SimulasiTokenListrik2\SimulasiTokenListrik2\obj\Debug\SimulasiTokenListrik2.csproj.GenerateResource.cache
+C:\Users\Devan\source\repos\SimulasiTokenListrik2\SimulasiTokenListrik2\obj\Debug\SimulasiTokenListrik2.csproj.CoreCompileInputs.cache
+C:\Users\Devan\source\repos\SimulasiTokenListrik2\SimulasiTokenListrik2\obj\Debug\SimulasiTokenListrik2.exe
+C:\Users\Devan\source\repos\SimulasiTokenListrik2\SimulasiTokenListrik2\obj\Debug\SimulasiTokenListrik2.pdb
